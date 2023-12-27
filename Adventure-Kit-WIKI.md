@@ -12,4 +12,6 @@
 
 You are free to grab, modify and distribute this software at your will.
 
+Please contribute ::)
+
 Use Ai with ethics, because they will learn it from you.
